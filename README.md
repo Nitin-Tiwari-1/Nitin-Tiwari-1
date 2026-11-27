@@ -37,8 +37,8 @@ with a focus on scalable backend development and clean code.
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/Nitin-Tiwari-1
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/nitin-tiwari-366721161/
+- Email: nitintiwari8983@gmail.com
 
 ---
 ⭐ Always learning and building better backend applications.
