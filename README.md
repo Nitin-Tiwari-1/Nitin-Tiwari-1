@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**Nitin-Tiwari-1/Nitin-Tiwari-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nitin Tiwari 👋
 
-Here are some ideas to get you started:
+### Backend Developer | PHP | Laravel | Java | Spring Boot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Backend Developer with 3.5+ years of professional experience
+building backend applications, REST APIs, and database-driven systems.
+
+Currently expanding my expertise in Java and Spring Boot,
+with a focus on scalable backend development and clean code.
+
+### 👨‍💻 About Me
+
+- 💼 3.5+ years of professional backend development experience
+- 🔭 Working on backend development and API-driven applications
+- 🌱 Learning Java, Spring Boot, Hibernate, and Microservices
+- 💡 Interested in REST API design, database optimization, and system design
+- 🎯 Looking for Backend Developer / Java Developer opportunities
+
+### 🛠️ Technical Skills
+
+**Backend:** PHP, Laravel, Java, Spring Boot
+
+**Database:** MySQL, PostgreSQL, SQL
+
+**Concepts:** REST APIs, OOP, MVC, CRUD, JDBC, Hibernate
+
+**Tools:** Git, GitHub, Maven, IntelliJ IDEA, Postman
+
+### 🚀 Featured Projects
+
+- Quiz Console Application / Job App Web Application - Java
+- Spring Boot Backend Applications
+- Spring JDBC and Hibernate Projects
+- REST API Development Projects
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/Nitin-Tiwari-1
+- LinkedIn: [Add your LinkedIn URL]
+- Email: [Add your professional email]
+
+---
+⭐ Always learning and building better backend applications.
